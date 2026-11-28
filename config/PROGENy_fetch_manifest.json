@@ -1,0 +1,41 @@
+{
+  "progeny_commit": "cad6be0514c3248b9465e48f1cfd2f6a4c3dfb6f",
+  "resources": [
+    {
+      "filename": "progeny_DESCRIPTION.txt",
+      "url": "https://raw.githubusercontent.com/saezlab/progeny/cad6be0514c3248b9465e48f1cfd2f6a4c3dfb6f/DESCRIPTION",
+      "bytes": 1881,
+      "sha256": "0550f9a5d9d995685b6e2f0b46deb60ae1897d34556253076e62c5336ba65d49"
+    },
+    {
+      "filename": "progeny_LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/saezlab/progeny/cad6be0514c3248b9465e48f1cfd2f6a4c3dfb6f/LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "filename": "progeny_data.r",
+      "url": "https://raw.githubusercontent.com/saezlab/progeny/cad6be0514c3248b9465e48f1cfd2f6a4c3dfb6f/R/data.r",
+      "bytes": 2050,
+      "sha256": "e0159d18ba7dfbe8b5d3b406ab5b72c0249d637db0fe0f4f885e5e692e786ec8"
+    },
+    {
+      "filename": "progeny_scoring.r",
+      "url": "https://raw.githubusercontent.com/saezlab/progeny/cad6be0514c3248b9465e48f1cfd2f6a4c3dfb6f/R/progeny.r",
+      "bytes": 9183,
+      "sha256": "2a34fbd1043932d204eec41c31026ab9b11c01094a632cc0786da32fca783270"
+    },
+    {
+      "filename": "progeny_getModel.r",
+      "url": "https://raw.githubusercontent.com/saezlab/progeny/cad6be0514c3248b9465e48f1cfd2f6a4c3dfb6f/R/progenySuppFunc.r",
+      "bytes": 9588,
+      "sha256": "61d5457d443b6b97fd21498ef4c6b499e4f5351acf3ed1f41d537c9464be3c6c"
+    },
+    {
+      "filename": "progeny_model_human_full.rda",
+      "url": "https://raw.githubusercontent.com/saezlab/progeny/cad6be0514c3248b9465e48f1cfd2f6a4c3dfb6f/data/model_human_full.rda",
+      "bytes": 4338248,
+      "sha256": "3094f1fa1bb5395c1074280402c0e30ef47ba9ec36f4829ca3e539d019255ee5"
+    }
+  ]
+}

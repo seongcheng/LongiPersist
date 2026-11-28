@@ -1,0 +1,87 @@
+{
+  "sampling": {
+    "states": 16,
+    "chains": 4,
+    "warmup": 1500,
+    "saved": 4096,
+    "thin": 1,
+    "adapt_delta": 0.95,
+    "max_depth": 12
+  },
+  "diagnostics": {
+    "targets": 1571,
+    "rhat_max": 1.01,
+    "bulk_ess_min": 400,
+    "tail_ess_min": 400,
+    "divergence": 0,
+    "depth_hits": 0,
+    "atom_exception": false
+  },
+  "generator": {
+    "bank_states": 32768,
+    "eligible": 32752,
+    "sampling": "iid uniform with replacement after exclusion of fitted16",
+    "old_T0_T1_state_excluded": false,
+    "C1_beta": [
+      0.5,
+      0,
+      0
+    ],
+    "Z0": "same paired latent x and program composition, independent count observations",
+    "frozen_denominators": "original real post TS/TR"
+  },
+  "truth": {
+    "atol": 1e-09,
+    "rtol": 1e-10,
+    "weights": "patient equal across16, split within patient across19 sampling units",
+    "quantiles": "inverse CDF",
+    "scale": "s>0 and s>32max(ulp(Q25),ulp(Q75)); no floor",
+    "ties": "all exact limiting coordinates retained",
+    "fit_isolated": true
+  },
+  "compact": {
+    "columns": 30,
+    "native_Z": 15,
+    "reconstructed_Z": 15,
+    "own_source_comparison": "bitwise uint64 identity before and after persistence",
+    "cross_Z_comparison": "frozen A2.post_record atol1e-8 rtol1e-10; no bitwise identity requirement across paths",
+    "per_chain_rows": 4096,
+    "ordered": true
+  },
+  "probability_groups": [
+    "0<=p<=0.025",
+    "0.025<p<0.975",
+    "0.975<=p<=1"
+  ],
+  "states": [
+    "S",
+    "F",
+    "U_time",
+    "U_eng",
+    "N",
+    "G"
+  ],
+  "formal_R_fixed": true,
+  "generation_block": {
+    "state_specific": "Record dataset G; continue next pre-registered dataset; no replacement state",
+    "shared_code_or_source_conflict": "Stop dependent calculations if shared source or input integrity fails.",
+    "candidate_scale_scan": "All 32752 candidates checked read-only; report unsafe count without filtering or changing probability"
+  },
+  "metrics": {
+    "bias": "mean median-minus-truth; sample SD/sqrt(S)",
+    "RMSE": "sqrt(mean squared error); delta-method MCSE from dataset squared error, NA at zero or fewer than2",
+    "coverage": "inclusive endpoints, conditional on S; Bernoulli plug-in MCSE with actual S and Wilson interval",
+    "misses": "truth below lower / above upper, mutually exclusive with coverage",
+    "means": "actual-S sample SD/sqrt(S)",
+    "cluster": "average5 patients within each dataset before cross-dataset MCSE",
+    "failures": "Report S, F, G, U_time, U_eng and N separately; distinguish the planned denominator of 200 from terminal fits S+F.",
+    "joint": "completed and covered C/R separately from conditional coverage",
+    "bounds": "truth-defined missing-output identification bounds separate from confidence intervals; G excluded due undefined truth",
+    "positive_fraction_groups": [
+      "[0,.025]",
+      "(.025,.975)",
+      "[.975,1]"
+    ],
+    "Z0_direction_accuracy": "not defined"
+  }
+}

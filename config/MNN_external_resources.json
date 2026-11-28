@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "lr_network_human_allInfo_30112033.rds",
+    "url": "https://zenodo.org/api/records/10229222/files/lr_network_human_allInfo_30112033.rds/content",
+    "record": "10229222",
+    "license": "CC-BY-4.0",
+    "bytes": 216189,
+    "sha256": "83b9b1be94b3271c33e3d1eaa1a8dac2c4b99b159ebcf775d1ee74d8d078b8e9"
+  },
+  {
+    "filename": "ligand_target_matrix_nsga2r_final.rds",
+    "url": "https://zenodo.org/api/records/7074291/files/ligand_target_matrix_nsga2r_final.rds/content",
+    "record": "7074291",
+    "license": "CC-BY-4.0",
+    "bytes": 262116605,
+    "sha256": "699fce17ff65e2511277359696306bb130aa833bd7f30dd9290ad9efd9dc9c5d"
+  }
+]

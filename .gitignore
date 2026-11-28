@@ -1,0 +1,11 @@
+local_outputs/
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv*/
+*.o
+*.dylib
+*.so
+producer_*
+*.log
+*.stderr

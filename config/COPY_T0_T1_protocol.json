@@ -1,0 +1,148 @@
+{
+  "cases": [
+    "COPY",
+    "T0",
+    "T1"
+  ],
+  "selected": [
+    {
+      "outer": 1,
+      "chain": 1,
+      "index": 319
+    },
+    {
+      "outer": 2,
+      "chain": 1,
+      "index": 3175
+    },
+    {
+      "outer": 3,
+      "chain": 1,
+      "index": 5896
+    },
+    {
+      "outer": 4,
+      "chain": 1,
+      "index": 7745
+    },
+    {
+      "outer": 5,
+      "chain": 2,
+      "index": 1170
+    },
+    {
+      "outer": 6,
+      "chain": 2,
+      "index": 3850
+    },
+    {
+      "outer": 7,
+      "chain": 2,
+      "index": 5321
+    },
+    {
+      "outer": 8,
+      "chain": 2,
+      "index": 6310
+    },
+    {
+      "outer": 9,
+      "chain": 3,
+      "index": 1503
+    },
+    {
+      "outer": 10,
+      "chain": 3,
+      "index": 3289
+    },
+    {
+      "outer": 11,
+      "chain": 3,
+      "index": 5799
+    },
+    {
+      "outer": 12,
+      "chain": 3,
+      "index": 6657
+    },
+    {
+      "outer": 13,
+      "chain": 4,
+      "index": 233
+    },
+    {
+      "outer": 14,
+      "chain": 4,
+      "index": 3203
+    },
+    {
+      "outer": 15,
+      "chain": 4,
+      "index": 5827
+    },
+    {
+      "outer": 16,
+      "chain": 4,
+      "index": 8124
+    }
+  ],
+  "generator_source": {
+    "chain": 1,
+    "index": 4095,
+    "part": 31,
+    "local_row": 127
+  },
+  "generator_seeds": {
+    "T0": 2026092801,
+    "T1": 2026092802
+  },
+  "conditional": {
+    "states": 16,
+    "chains": 4,
+    "warmup": 1500,
+    "saved": 1024,
+    "thin": 1,
+    "adapt_delta": 0.95,
+    "max_depth": 12
+  },
+  "truth": {
+    "T0": "xpost/qpost exactly paired xpre/qpre; independent count observations; constrained zero latent changes",
+    "T1": "beta=(0.5,0,0); independent conditional-model time and program residuals; actual signs not fixed",
+    "tolerance": {
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    "scale": "s>0 and s>32max(ulp(q25),ulp(q75)); no floor",
+    "isolation": "fit reads only case INPUT and omega job files; never GENERATOR/TRUTH"
+  },
+  "ppc": {
+    "total": 512,
+    "per_phase_level": 128,
+    "baseline": "16 selected states x8 count replicas per level",
+    "post": "16 states x4 chains x indices(1023,3071) per level",
+    "fresh_residual": "redraw program residual only; same fresh pi in obs/rep deviance",
+    "primary": "fresh_residual pooled128 ranks baseline2,5,10 post1,2,3; linear inclusive .025/.975; unknown retained"
+  },
+  "generic_atom_rule": {
+    "enabled": true,
+    "nonconstant_only": true,
+    "exact_formula_anchor_limiting_coordinate_float_proof": true,
+    "event_rhat_max": 1.01,
+    "event_ess_min": 400,
+    "event_conditional_mcse_max": 0.01,
+    "both_outcomes_each_half_chain": true,
+    "blocks_per_chain": 16,
+    "original_NA_and_strict_failure_retained": true,
+    "ordinary_gates_unchanged": true,
+    "diagnostic_check_only": true
+  },
+  "diagnostics": {
+    "rhat_max": 1.01,
+    "bulk_ess_min": 400,
+    "tail_ess_min": 400,
+    "divergences": 0,
+    "depth_hits": 0,
+    "per_omega": true,
+    "no_mixture_ess": true
+  }
+}

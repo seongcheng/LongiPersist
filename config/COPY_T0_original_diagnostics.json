@@ -1,0 +1,69 @@
+{
+  "source_sha256": "4b5e68e5c879100711f3dea3c871a75e7d564ba511ff7ffcfc189a161e363e10",
+  "diagnostics": {
+    "COPY": {
+      "groups": 16,
+      "strict_pass": 16,
+      "max_rhat": 1.0096285355322576,
+      "min_bulk_ess": 3444.3032350787876,
+      "min_tail_ess": 1839.254618662491,
+      "undefined_main_metric_cells": 0,
+      "undefined_positive_event_ess_count": 368,
+      "divergences": 0,
+      "depth_hits": 0,
+      "failures": [],
+      "atom_exemptions_used": 0,
+      "diagnostic_compute_seconds": 243.44609808921814
+    },
+    "T0": {
+      "groups": 16,
+      "strict_pass": 16,
+      "max_rhat": 1.0095408662335488,
+      "min_bulk_ess": 3007.48779708144,
+      "min_tail_ess": 1640.4232311469389,
+      "undefined_main_metric_cells": 0,
+      "undefined_positive_event_ess_count": 371,
+      "divergences": 0,
+      "depth_hits": 0,
+      "failures": [],
+      "atom_exemptions_used": 0,
+      "diagnostic_compute_seconds": 249.17379570007324
+    },
+    "T1": {
+      "groups": 6,
+      "strict_pass": 5,
+      "max_rhat": 1.0100536523871009,
+      "min_bulk_ess": 3863.6374741757477,
+      "min_tail_ess": 1922.8331400354955,
+      "undefined_main_metric_cells": 0,
+      "undefined_positive_event_ess_count": 174,
+      "divergences": 0,
+      "depth_hits": 0,
+      "failures": [
+        {
+          "outer": 6,
+          "target": "eta_full.4.11",
+          "failed_fields": [
+            "rhat"
+          ],
+          "rhat": 1.0100536523871009,
+          "bulk_ess": 6882.617035651169,
+          "tail_ess": 2817.9768145477797,
+          "constant": false
+        }
+      ],
+      "atom_exemptions_used": 0,
+      "diagnostic_compute_seconds": 93.09058833122253
+    }
+  },
+  "baseline_original_NA": [
+    "M.8",
+    "C.8"
+  ],
+  "completed": [
+    "real16 saved-draw PPC",
+    "COPY16",
+    "T0_16"
+  ],
+  "note": "Short T1 failure is preserved as historical context; final T1 uses long4096 SUMMARY.json."
+}

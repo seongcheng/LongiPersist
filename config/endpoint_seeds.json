@@ -1,0 +1,42 @@
+{
+  "oracle": {
+    "Z0/r0021": {
+      "seeds": [
+        602021111,
+        602021112,
+        602021113,
+        602021114
+      ],
+      "rule": "reuse original outer1 chain seeds; changed baseline input, no prefix identity claim; not independent repeats"
+    },
+    "Z0/r0010": {
+      "seeds": [
+        602010111,
+        602010112,
+        602010113,
+        602010114
+      ],
+      "rule": "reuse original outer1 chain seeds; changed baseline input, no prefix identity claim; not independent repeats"
+    },
+    "Z0/r0001": {
+      "seeds": [
+        602001111,
+        602001112,
+        602001113,
+        602001114
+      ],
+      "rule": "reuse original outer1 chain seeds; changed baseline input, no prefix identity claim; not independent repeats"
+    },
+    "C1/r0008": {
+      "seeds": [
+        601008111,
+        601008112,
+        601008113,
+        601008114
+      ],
+      "rule": "reuse original outer1 chain seeds; changed baseline input, no prefix identity claim; not independent repeats"
+    }
+  },
+  "new_generation_rng_calls": 0,
+  "extra_sampling_seeds": 0
+}

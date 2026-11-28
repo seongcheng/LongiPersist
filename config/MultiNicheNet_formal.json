@@ -1,0 +1,59 @@
+{
+  "full_gene_rows": 56334,
+  "gene_mapping_policy": "Fixed GENCODE v25 gene records are this package's annotation mapping, not an assertion of the original alignment version. Map only unique stable Ensembl-to-symbol and alias-normalized unique matches. Keep unmapped/ambiguous Ensembl rows and counts through native expression filtering; do not sum distinct IDs or take the first ambiguous mapping.",
+  "method": "MultiNicheNet 2.0.1 / NicheNet 2.2.0 native SCE workflow",
+  "parameters": {
+    "batches": null,
+    "contrasts": [
+      "Post-Pre",
+      "Pre-Post"
+    ],
+    "covariates": "patient",
+    "empirical_pval": false,
+    "fraction_cutoff": 0.05,
+    "internal_receivers": [
+      "Macrophage",
+      "Malignant"
+    ],
+    "internal_senders": [
+      "Macrophage",
+      "Malignant"
+    ],
+    "ligand_activity_down": false,
+    "logFC_threshold": 0.5,
+    "min_cells": 10,
+    "min_sample_prop": 0.5,
+    "n_cores": 1,
+    "p_val_adj": false,
+    "p_val_threshold": 0.05,
+    "reported_axis": [
+      "Macrophage",
+      "Malignant",
+      "TNF",
+      "TNFRSF1A"
+    ],
+    "scenario": "regular",
+    "top_n_target": 250
+  },
+  "patients": [
+    "P04",
+    "P05",
+    "P15",
+    "P16",
+    "P34"
+  ],
+  "samples": [
+    "P04_M1-1",
+    "P04_M2-1",
+    "P05_M1-1",
+    "P05_M2-1",
+    "P15_M1-1",
+    "P15_M2-1",
+    "P16_M1-1",
+    "P16_M2-1",
+    "P34_M1-1",
+    "P34_M2-1"
+  ],
+  "selected_cells": 13674,
+  "selected_nnz": 61949084
+}

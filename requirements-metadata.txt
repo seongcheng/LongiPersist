@@ -1,0 +1,2 @@
+# Optional workbook metadata audit
+openpyxl==3.1.5

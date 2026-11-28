@@ -1,0 +1,69 @@
+{
+  "endpoint_cases": [
+    "Z0/r0021",
+    "Z0/r0010",
+    "Z0/r0001",
+    "C1/r0008",
+    "C1/r0001",
+    "Z0/r0026",
+    "Z0/r0016",
+    "Z0/r0002"
+  ],
+  "oracle_cases": [
+    "Z0/r0021",
+    "Z0/r0010",
+    "Z0/r0001",
+    "C1/r0008"
+  ],
+  "sites": [
+    3,
+    6,
+    9,
+    11,
+    19
+  ],
+  "labels": [
+    "P04",
+    "P05",
+    "P15",
+    "P16",
+    "P34"
+  ],
+  "endpoint_definition": {
+    "events": [
+      "delta_le_truth",
+      "delta_gt_zero"
+    ],
+    "event_targets": 1280,
+    "event_rhat": "raw_rhat(ranks(split(binary))) frozen existing event convention",
+    "event_ess": "ess_rows(split(binary))",
+    "mcse": "sqrt(p*(1-p)/ESS); null when undefined",
+    "mixture_mcse": "sqrt(sum(state_mcse**2))/16 only if all states defined; fixed16 conditional only",
+    "quantiles": "inverse empirical CDF",
+    "blocks": "whole; each of4 chains; first/last2048 per chain; four contiguous1024 positions per chain; equal1/16 state weights in every mixture",
+    "no_quantile_mcse_claim": true,
+    "NA_preserved": true,
+    "old_diagnostics_unchanged": true
+  },
+  "oracle_definition": {
+    "warmup": 1500,
+    "saved": 4096,
+    "thin": 1,
+    "adapt_delta": 0.95,
+    "max_depth": 12,
+    "chains": 4,
+    "parallel": 2,
+    "targets": 1571,
+    "rhat_max": 1.01,
+    "ess_min": 400,
+    "divergence_max": 0,
+    "depth_max": 0,
+    "baseline": "saved generator omega only; all19 baseline units",
+    "truth_isolated": true,
+    "no_case_replacement": true
+  },
+  "limitations": [
+    "Selected diagnostic examples; no coverage estimation",
+    "Compact Z cannot recover all parameter draws"
+  ]
+}

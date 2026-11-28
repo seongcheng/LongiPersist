@@ -1,0 +1,49 @@
+{
+  "fixed_set": {
+    "C1": [
+      1,
+      121
+    ],
+    "Z0": [
+      1,
+      120
+    ]
+  },
+  "selection_rule": [
+    "first2 Z0 P04 truth below interval",
+    "first2 Z0 P04 truth above interval",
+    "first2 Z0 P04 covered",
+    "first1 C1 P15 or P16 uncovered",
+    "first1 C1 all5 covered"
+  ],
+  "replay_config": {
+    "states": 16,
+    "chains": 4,
+    "saved": 4096,
+    "weights": [
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625
+    ]
+  },
+  "tolerances": {
+    "truth_atol": 1e-09,
+    "truth_rtol": 1e-10,
+    "dualZ_atol": 1e-08,
+    "dualZ_rtol": 1e-10
+  },
+  "freeze_scope": "241 datasets; 8 deterministically selected diagnostic examples."
+}

@@ -1,0 +1,57 @@
+{
+  "T0": "unchanged; no regeneration or refit",
+  "adapt_delta": 0.95,
+  "bulk_ess_min": 400,
+  "depth_hits_max": 0,
+  "divergence_max": 0,
+  "first_run_states": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "formal_simulation": false,
+  "max_depth": 12,
+  "mixture": "16 equal states, each 4x4096; inverseCDF on exact Fraction score draws converted to binary64; no cross-state ESS",
+  "new_states": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "prefix_states": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "reuse_states": [
+    6
+  ],
+  "rhat_max": 1.01,
+  "saved": 4096,
+  "scale_rule": "s>0 and s>32max(ulp(Q25),ulp(Q75))",
+  "stop": "Any scientific failure stops further T1 sampling; no subset mixture.",
+  "tail_ess_min": 400,
+  "targets": 1571,
+  "thin": 1,
+  "warmup": 1500
+}

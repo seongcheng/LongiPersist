@@ -1,0 +1,106 @@
+{
+  "samples": [
+    "P04_M1-1",
+    "P04_M2-1",
+    "P05_M1-1",
+    "P05_M2-1",
+    "P15_M1-1",
+    "P15_M2-1",
+    "P16_M1-1",
+    "P16_M2-1",
+    "P34_M1-1",
+    "P34_M2-1"
+  ],
+  "GEO_accession": "GSE222556",
+  "input_format": "Original per-sample Matrix Market count matrices, barcodes and features; labels from the included public annotation table.",
+  "native_frames": {
+    "COMPARISON_SUMMARY.json": {
+      "cap_bytes": 262144,
+      "category": "meta"
+    },
+    "MAPPING_AUDIT.json": {
+      "cap_bytes": 262144,
+      "category": "meta"
+    },
+    "R_SESSION.txt": {
+      "cap_bytes": 262144,
+      "category": "meta"
+    },
+    "axis_results.csv": {
+      "cap_bytes": 8388608,
+      "category": "csv"
+    },
+    "background_filtering.csv": {
+      "cap_bytes": 8388608,
+      "category": "csv"
+    },
+    "component_comparison.csv": {
+      "cap_bytes": 8388608,
+      "category": "csv"
+    },
+    "de_1.csv.gz": {
+      "cap_bytes": 8388608,
+      "category": "csv"
+    },
+    "de_2.csv.gz": {
+      "cap_bytes": 8388608,
+      "category": "csv"
+    },
+    "ligand_activities.csv.gz": {
+      "cap_bytes": 8388608,
+      "category": "csv"
+    },
+    "rank_1.csv.gz": {
+      "cap_bytes": 8388608,
+      "category": "csv"
+    },
+    "rank_2.csv.gz": {
+      "cap_bytes": 8388608,
+      "category": "csv"
+    },
+    "rank_3.csv.gz": {
+      "cap_bytes": 8388608,
+      "category": "csv"
+    },
+    "rank_4.csv.gz": {
+      "cap_bytes": 8388608,
+      "category": "csv"
+    },
+    "samples.csv": {
+      "cap_bytes": 8388608,
+      "category": "csv"
+    },
+    "source_expression.csv.gz": {
+      "cap_bytes": 8388608,
+      "category": "csv"
+    },
+    "stage_activity.json": {
+      "cap_bytes": 262144,
+      "category": "meta"
+    },
+    "stage_de.json": {
+      "cap_bytes": 262144,
+      "category": "meta"
+    },
+    "stage_expression.json": {
+      "cap_bytes": 262144,
+      "category": "meta"
+    },
+    "stage_filtering.json": {
+      "cap_bytes": 262144,
+      "category": "meta"
+    },
+    "stage_loading.json": {
+      "cap_bytes": 262144,
+      "category": "meta"
+    },
+    "stage_prioritization.json": {
+      "cap_bytes": 262144,
+      "category": "meta"
+    },
+    "tnf_targets.csv.gz": {
+      "cap_bytes": 8388608,
+      "category": "csv"
+    }
+  }
+}
